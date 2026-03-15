@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تواصل معنا - Loving Home Hotel</title>
+<link rel="stylesheet" href="style.css">
+<link rel="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="header-wrapper">
+  <div class="top-bar">
+    <div class="right"><span>أدرج ضمن الاحتمالات</span></div>
+    <div class="left"><span>تسجيل دخول العملاء</span><button class="reserve-btn" onclick="showBookingForm()">احجز الآن</button></div>
+  </div>
+  <div class="divider"></div>
+  <div class="navbar">
+    <div class="hamburger">☰</div>
+    <div class="menu">
+      <a href="indx.html">الرئيسية</a>
+      <a href="about us.html">من نحن</a>
+      <a href="rooms.html">الغرف</a>
+      <a href="Services.html">الخدمات</a>
+      <a href="Booking.html">الحجوزات</a>
+      <a href="Contact.html">تواصل معنا</a>
+    </div>
+    <div class="logo">
+      <div class="en">Loving Home Hotel</div>
+      <div class="ar">هوتيل لوفينق هوم</div>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+  <div style="text-align:center; padding: 40px 20px; background: linear-gradient(135deg, #f0f9ff, white); border-radius: 20px; margin: 20px;">
+    <h1 style="color: var(--brand); font-size: 2.5em; margin-bottom: 15px;"><i class="fas fa-phone"></i> تواصل معنا</h1>
+    <p style="font-size: 1.3em; color: #555; max-width: 600px; margin: 0 auto;">نحن هنا لمساعدتك في حجوزاتك أو استفساراتك</p>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin: 40px 0;">
+    <div style="background: white; padding: 30px; border-radius: 15px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+      <i class="fas fa-phone" style="font-size: 3em; color: var(--brand); margin-bottom: 15px;"></i>
+      <h3 style="color: var(--brand);">الهاتف</h3>
+      <p style="font-size: 1.2em; margin-bottom: 15px;">079-123-4567</p>
+      <a href="tel:0791234567" style="color: white; background: var(--brand); padding: 10px 20px; border-radius: 25px; text-decoration: none;">اتصل الآن</a>
+    </div>
+
+    <div style="background: white; padding: 30px; border-radius: 15px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+      <i class="fas fa-envelope" style="font-size: 3em; color: var(--brand); margin-bottom: 15px;"></i>
+      <h3 style="color: var(--brand);">البريد الإلكتروني</h3>
+      <p style="font-size: 1.2em; margin-bottom: 15px;">info@lovinghomehotel.com</p>
+      <a href="mailto:info@lovinghomehotel.com" style="color: white; background: var(--brand); padding: 10px 20px; border-radius: 25px; text-decoration: none;">أرسل بريد</a>
+    </div>
+
+    <div style="background: white; padding: 30px; border-radius: 15px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+      <i class="fas fa-map-marker-alt" style="font-size: 3em; color: var(--brand); margin-bottom: 15px;"></i>
+      <h3 style="color: var(--brand);">العنوان</h3>
+      <p style="font-size: 1.2em; margin-bottom: 15px;">شارع الحيوانات الأليفة، المدينة</p>
+    </div>
+  </div>
+
+  <div style="background: #f8f9fa; padding: 30px; border-radius: 15px; margin: 40px 0; text-align: center;">
+    <h3 style="color: var(--brand); margin-bottom: 15px;"><i class="fas fa-clock"></i> ساعات العمل</h3>
+    <p>الأحد - الخميس: <strong>8:00 ص - 8:00 م</strong></p>
+    <p>الجمعة - السبت: <strong>9:00 ص - 6:00 م</strong></p>
+  </div>
+
+  <div style="max-width: 500px; margin: 40px auto;">
+    <h2 style="text-align: center; color: var(--brand); margin-bottom: 25px;"><i class="fas fa-comment"></i> أرسل رسالة</h2>
+    <form onsubmit="submitContact(event)" style="display: flex; flex-direction: column; gap: 15px;">
+      <input type="text" id="contactName" placeholder="اسمك" required style="padding: 15px; border: 1px solid #ddd; border-radius: 10px; font-size: 16px;">
+      <input type="email" id="contactEmail" placeholder="البريد الإلكتروني" required style="padding: 15px; border: 1px solid #ddd; border-radius: 10px; font-size: 16px;">
+      <textarea id="contactMessage" rows="5" placeholder="رسالتك" required style="padding: 15px; border: 1px solid #ddd; border-radius: 10px; font-size: 16px; resize: vertical;"></textarea>
+      <button type="submit" class="reserve-btn" style="padding: 15px; font-size: 18px;">إرسال <i class="fas fa-paper-plane"></i></button>
+    </form>
+    <p id="contactResult" style="color: green; font-weight: bold; margin-top: 15px; text-align: center;"></p>
+  </div>
+
+  <div style="text-align: center; padding: 40px 20px; background: linear-gradient(135deg, var(--brand), #15564d); color: white; border-radius: 20px; margin: 40px 0;">
+    <h3 style="margin-bottom: 20px;"><i class="fas fa-paw"></i> جاهز لحجز؟</h3>
+    <button class="reserve-btn" onclick="showBookingForm()" style="background: white; color: var(--brand); padding: 15px 30px; font-size: 18px; border: none;">احجز الآن</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

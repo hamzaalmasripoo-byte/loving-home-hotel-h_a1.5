@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loving Home Hotel - الوجهة الفاخرة لكلبك</title>
+<link rel="stylesheet" href="style.css">
+<link rel="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="header-wrapper">
+  <div class="top-bar">
+    <div class="right"><span>أدرج ضمن الاحتمالات</span></div>
+    <div class="left"><span>تسجيل دخول العملاء</span><button class="reserve-btn" onclick="showBookingForm()">احجز الآن</button></div>
+  </div>
+  <div class="divider"></div>
+  <div class="navbar">
+    <div class="hamburger">☰</div>
+    <div class="menu">
+      <a href="indx.html" class="active">الرئيسية</a>
+      <a href="about us.html">من نحن</a>
+      <a href="rooms.html">الغرف</a>
+      <a href="Services.html">الخدمات</a>
+      <a href="Booking.html">الحجوزات</a>
+      <a href="Contact.html">تواصل معنا</a>
+    </div>
+    <div class="logo">
+      <div class="en">Loving Home Hotel</div>
+      <div class="ar">هوتيل لوفينق هوم</div>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+  <!-- Hero Section Enhanced -->
+  <div class="hero-enhanced">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-paw"></i> #1 فندق للكلاب
+      </div>
+      <h1 class="hero-title">أهلاً بكم في <span class="gradient-text">لوفينغ هوم</span></h1>
+      <p class="hero-subtitle">تجربة إقامة فاخرة لكلبك مع رعاية شاملة 24/7 في قلب المدينة</p>
+      <div class="hero-buttons">
+        <button class="reserve-btn hero-primary" onclick="showBookingForm()">
+          <i class="fas fa-calendar-check"></i> احجز الآن
+        </button>
+        <button class="hero-secondary" onclick="scrollToRooms()">
+          <i class="fas fa-mouse-pointer"></i> شاهد الغرف
+        </button>
+      </div>
+      <div class="hero-stats">
+        <span>500+ <small>كلاب سعيدة</small></span>
+        <span>5+ <small>سنوات خبرة</small></span>
+        <span>100% <small>رضا</small></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Rooms Preview -->
+  <section class="quick-preview" id="rooms-preview">
+    <h2 class="section-title"><i class="fas fa-gem"></i> أفضل الغرف لكلبك</h2>
+    <div class="preview-grid">
+      <div class="preview-card" onclick="location.href='rooms.html'">
+        <img src="https://static.sayidaty.net/styles/900_scale/public/2018/09/17/4150001-199861099.jpg.webp" alt="غرفة أساسية">
+        <div class="preview-overlay">
+          <h4>غرفة أساسية</h4>
+          <p>من $50/ليلة</p>
+        </div>
+      </div>
+      <div class="preview-card popular" onclick="location.href='rooms.html'">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK2qRCVIKKy9x5SLmyaTqHctP_KWB44lgZig&s" alt="ديلوكس">
+        <div class="preview-overlay">
+          <h4>ديلوكس <i class="fas fa-crown"></i></h4>
+          <p>من $75/ليلة</p>
+        </div>
+      </div>
+      <div class="preview-card" onclick="location.href='rooms.html'">
+        <img src="https://static.sayidaty.net/styles/900_scale/public/2018/09/17/4149976-1344733542.jpg.webp" alt="جناح فاخر">
+        <div class="preview-overlay">
+          <h4>جناح فاخر</h4>
+          <p>من $100/ليلة</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Highlights -->
+  <section class="services-home">
+    <h2 class="section-title"><i class="fas fa-heartbeat"></i> ما يميزنا</h2>
+    <div class="services-home-grid">
+      <div class="service-home-item">
+        <i class="fas fa-clock service-icon"></i>
+        <h4>رعاية 24/7</h4>
+        <p>مراقبة مستمرة وتواصل فوري معك</p>
+      </div>
+      <div class="service-home-item">
+        <i class="fas fa-utensils service-icon"></i>
+        <h4>تغذية مخصصة</h4>
+        <p>وجبات مصممة حسب احتياجات كلبك</p>
+      </div>
+      <div class="service-home-item">
+        <i class="fas fa-gamepad service-icon"></i>
+        <h4>ترفيه يومي</h4>
+        <p>برامج لعب ونشاط مخصصة</p>
+      </div>
+      <div class="service-home-item">
+        <i class="fas fa-stethoscope service-icon"></i>
+        <h4>بيطري متخصص</h4>
+        <p>خدمات طبية متوفرة على مدار الساعة</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Current Offers -->
+  <section class="offers-section">
+    <h2 class="section-title"><i class="fas fa-tags"></i> عروضنا الحالية</h2>
+    <div class="offers-grid">
+      <div class="offer-card">
+        <img src="https://png.pngtree.com/thumb_back/fh260/background/20230723/pngtree-a-hotel-room-with-a-stunning-3d-rendered-luxurious-blue-bedroom-image_3771385.jpg" alt="عرض الصيف">
+        <div class="offer-info">
+          <h4>عرض الصيف 🔥</h4>
+          <p><strong>خصم 20%</strong> على جميع الغرف حتى نهاية الشهر</p>
+          <div class="offer-badge">محدود</div>
+        </div>
+      </div>
+      <div class="offer-card">
+        <img src="https://image-tc.galaxy.tf/wijpeg-7kwhq9ax2327498qf9d4cmqpf/z90868cv_wide.jpg?crop=0%2C100%2C1920%2C1080" alt="باقة الأسرة">
+        <div class="offer-info">
+          <h4>باقة الأسرة 👨‍👩‍👧‍👦</h4>
+          <p>الكلب الثاني مجاناً عند حجز غرفتين</p>
+          <div class="offer-badge">عائلي</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials-section">
+    <h2 class="section-title"><i class="fas fa-quote-left"></i> آراء عملائنا</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <p>أفضل مكان لكلبي على الإطلاق الرعاية ممتازة والتحديثات اليومية مريحة جداً.</p>
+        <div class="testimonial-author">
+          <div>
+            <h5>سارة أحمد</h5>
+            <div class="stars"></div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <p>الفريق محترف جداً والكلاب سعيدة دائما. نرجع دائما</p>
+        <div class="testimonial-author">
+          <div>
+            <h5>أحمد محمد</h5>
+            <div class="stars"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <section class="final-cta" style="background: linear-gradient(135deg, var(--brand) 0%, #15564d 100%); color: white; text-align: center; padding: 80px 20px; border-radius: 30px 30px 0 0; margin: 80px 0 40px 0;">
+    <h2 style="font-size: 3em; margin-bottom: 20px;"><i class="fas fa-rocket"></i> جاهز لإقامة لا تُنسى؟</h2>
+    <p style="font-size: 1.3em; margin-bottom: 40px;">احجز الآن واستمتع بخدماتنا الفاخرة</p>
+    <button class="reserve-btn" onclick="showBookingForm()" style="font-size: 1.3em; padding: 20px 50px; background: white; color: var(--brand); border: none;">ابدأ الحجز <i class="fas fa-arrow-left"></i></button>
+  </section>
+</div>
+
+<script>
+function scrollToRooms() {
+  document.getElementById('rooms-preview').scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+<script src="script.js"></script>
+
+<style>
+.hero-enhanced {
+  position: relative;
+  height: 100vh;
+  background: linear-gradient(-45deg, #667eea, #764ba2, #f093fb, #f5576c), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="75" cy="75" r="1.5" fill="rgba(255,255,255,0.05)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+  background-size: 400% 400%, cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  animation: gradientShift 15s ease infinite;
+}
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 1;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  text-align: center;
+  color: white;
+  animation: fadeInUp 1s ease;
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-badge {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  padding: 10px 25px;
+  border-radius: 50px;
+  margin-bottom: 20px;
+  display: inline-block;
+  font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+.hero-title {
+  font-size: 4em;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+.gradient-text {
+  background: linear-gradient(45deg, #fff, #f0f9ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-subtitle {
+  font-size: 1.5em;
+  margin-bottom: 40px;
+  opacity: 0.95;
+}
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.hero-primary {
+  background: #fff !important;
+  color: var(--brand) !important;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+.hero-secondary {
+  background: transparent;
+  border: 2px solid rgba(255,255,255,0.7);
+  color: white;
+  padding: 15px 30px;
+}
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  font-size: 1.3em;
+}
+.hero-stats span {
+  text-align: center;
+}
+.hero-stats small {
+  display: block;
+  font-size: 0.6em;
+  opacity: 0.8;
+  margin-top: 5px;
+}
+.section-title {
+  text-align: center;
+  font-size: 2.8em;
+  color: var(--brand);
+  margin-bottom: 60px;
+  position: relative;
+}
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  right: 50%;
+  transform: translateX(50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--brand), transparent);
+}
+.preview-grid, .services-home-grid, .offers-grid, .testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+}
+.preview-card, .service-home-item, .offer-card, .testimonial-card {
+  position: relative;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.preview-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 35px 80px rgba(0,0,0,0.2);
+}
+.preview-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+.preview-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.9));
+  color: white;
+  padding: 30px 25px 25px;
+}
+.preview-overlay h4 {
+  margin: 0 0 5px 0;
+  font-size: 1.6em;
+}
+.popular {
+  border: 3px solid #f59e0b !important;
+}
+.service-icon {
+  font-size: 4em;
+  color: var(--brand);
+  margin-bottom: 20px;
+}
+.offer-card img {
+  height: 200px;
+  object-fit: cover;
+}
+.offer-info {
+  padding: 25px;
+}
+.offer-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #10b981;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.testimonial-card {
+  background: white;
+  padding: 40px 30px;
+  text-align: center;
+}
+.testimonial-card p {
+  font-style: italic;
+  font-size: 1.3em;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  color: #374151;
+}
+.author-avatar {
+  border-radius: 50%;
+  margin-left: 15px;
+  width: 60px;
+  height: 60px;
+}
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.testimonial-author h5 {
+  margin: 0 0 5px 0;
+  color: var(--brand);
+}
+.stars {
+  color: #fbbf24;
+}
+@media (max-width: 768px) {
+  .hero-title { font-size: 2.8em; }
+  .hero-buttons { flex-direction: column; align-items: center; }
+  .hero-stats { gap: 30px; }
+  .preview-grid, .services-home-grid { grid-template-columns: 1fr; }
+}
+</style>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الخدمات - Loving Home Hotel</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="header-wrapper">
+  <div class="top-bar">
+    <div class="right"><span>أدرج ضمن الاحتمالات</span></div>
+    <div class="left"><span>تسجيل دخول العملاء</span><button class="reserve-btn" onclick="showBookingForm()">احجز الآن</button></div>
+  </div>
+  <div class="divider"></div>
+  <div class="navbar">
+    <div class="hamburger">☰</div>
+    <div class="menu">
+      <a href="indx.html">الرئيسية</a>
+      <a href="about us.html">من نحن</a>
+      <a href="rooms.html">الغرف</a>
+      <a href="Services.html" class="active">الخدمات</a>
+      <a href="Booking.html">الحجوزات</a>
+      <a href="Contact.html">تواصل معنا</a>
+    </div>
+    <div class="logo">
+      <div class="en">Loving Home Hotel</div>
+      <div class="ar">هوتيل لوفينق هوم</div>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+  <h2><i class="fas fa-paw"></i> صالة للحلاقة ومنتجع المرافق المقدمة</h2>
+  <p>نقدم مجموعة شاملة من الخدمات المصممة خصيصًا لضمان راحة وسعادة كلبك خلال إقامته معنا.</p>
+  
+  <div class="services-grid">
+    <div class="service-card">
+      <i class="fas fa-bed service-icon"></i>
+      <h3>غرف مزودة بتدفئة/ تبريد تحت الأرضية وتلفزيون</h3>
+    </div>
+    
+    <div class="service-card">
+      <i class="fas fa-car service-icon"></i>
+      <h3>خدمة التوصيل "من وإلى المكان"</h3>
+    </div>
+    
+    <div class="service-card">
+      <i class="fas fa-shield-alt service-icon"></i>
+      <h3>مراعي خارجية آمنة</h3>
+    </div>
+    
+    <div class="service-card">
+      <i class="fas fa-heartbeat service-icon"></i>
+      <h3>خدمات بيطرية متاحة على مدار 24 ساعة</h3>
+    </div>
+    
+    <div class="service-card">
+      <i class="fas fa-video service-icon"></i>
+      <h3>مرافق أخرى</h3>
+      <p style="color: #718096; line-height: 1.6; margin-bottom: 15px;">نوفر مجموعة شاملة من المرافق الترفيهية والراحة لضمان إقامة ممتعة وصحية لكلبك.</p>
+      <p style="color: #718096; line-height: 1.6; margin-bottom: 15px;">تشمل خدمات المراقبة على مدار الساعة، رحلات تمشية يومية في الغابات الآمنة، مساحة عشب خاصة للعب الطبيعي، وحظيرة لعب داخلية مجهزة بألعاب تفاعلية.</p>
+      <p style="color: #718096; line-height: 1.6; margin-bottom: 15px;">كل هذه المرافق مصممة وفق أعلى معايير السلامة والنظافة ليتمتع كلبك بإقامة لا تُنسى.</p>
+      <ul style="text-align: right; padding-right: 20px;">
+        <li><strong>مراقبة الحيوانات الأليفة:</strong> مراقبة 24/7 بكاميرات عالية الدقة وطاقم مدرب لضمان السلامة.</li>
+        <li><strong>التمشية في الغابات:</strong> رحلات يومية آمنة في غابات طبيعية مع مرافقين محترفين.</li>
+        <li><strong>مساحة عشب خاصة:</strong> منطقة عشبية خاصة للعب الطبيعي والاسترخاء بعيداً عن الآخرين.</li>
+        <li><strong>حظيرة لعب داخلية:</strong> مساحة مغلقة مجهزة بألعاب تفاعلية وأرضيات آمنة للطقس السيئ.</li>
+      </ul>
+    </div>
+  </div>
+  
+  <div style="text-align:center; margin-top:40px;">
+    <button class="reserve-btn" onclick="showBookingForm()" style="font-size:1.2em; padding:15px 30px;">احجز خدمتك المفضلة الآن <i class="fas fa-arrow-left"></i></button>
+  </div>
+</div>
+
+<style>
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+.service-card {
+  background: linear-gradient(135deg, #fff 0%, #f8f9ff 100%);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid #e0e7ff;
+}
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+.service-icon {
+  font-size: 4em;
+  color: #667eea;
+  margin-bottom: 20px;
+  display: block;
+}
+.service-card h3 {
+  color: #2d3748;
+  margin-bottom: 15px;
+  font-size: 1.5em;
+}
+.service-card p {
+  color: #718096;
+  line-height: 1.6;
+}
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+</style>
+
+<script src="script.js"></script>
+</body>
+</html>
+

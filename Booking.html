@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الحجز - Loving Home Hotel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header-wrapper">
+  <div class="top-bar">
+    <div class="right"><span>أدرج ضمن الاحتمالات</span></div>
+    <div class="left"><span>تسجيل دخول العملاء</span><button class="reserve-btn" onclick="showBookingForm()">احجز الآن</button></div>
+  </div>
+  <div class="divider"></div>
+  <div class="navbar">
+    <div class="hamburger">☰</div>
+    <div class="menu">
+<a href="indx.html">الرئيسية</a>
+      <a href="about us.html">من نحن</a>
+      <a href="rooms.html">الغرف</a>
+      <a href="Services.html">الخدمات</a>
+      <a href="Booking.html" class="active">الحجوزات</a>
+      <a href="Contact.html">تواصل معنا</a>
+    </div>
+    <div class="logo">
+      <div class="en">Loving Home Hotel</div>
+      <div class="ar">هوتيل لوفينق هوم</div>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+  <h2>نموذج الحجز</h2>
+  <p>احجز إقامة فاخرة لكلبك في فندق لوفينغ هوم. املأ النموذج أدناه وسنتواصل معك قريبًا لتأكيد الحجز.</p>
+  
+  <h3>معلومات الحجز</h3>
+  <form id="bookingForm" onsubmit="submitBooking(event)">
+    <input type="text" placeholder="اسمك" id="name" required>
+    <input type="text" placeholder="اسم كلبك" id="dogName" required>
+    <input type="email" placeholder="البريد الالكتروني" id="email" required>
+    <input type="tel" placeholder="رقم الهاتف" id="phone" required>
+    <select id="roomType">
+      <option value="Standard Dog Room">غرفة عادية للكلاب - $50/ليلة</option>
+      <option value="Luxury Dog Suite">جناح فاخر للكلاب - $100/ليلة</option>
+      <option value="Deluxe Dog Room">غرفة ديلوكس للكلاب - $75/ليلة</option>
+    </select>
+    <input type="number" placeholder="عدد الليالي" id="nights" required min="1">
+    <input type="date" id="checkin" required>
+    <textarea placeholder="ملاحظات إضافية (اختياري)" id="notes" rows="3"></textarea>
+    <button class="reserve-btn" type="submit">احجز الآن</button>
+  </form>
+  <p id="bookingResult" style="color:green;font-weight:bold;margin-top:15px;"></p>
+  
+  <h3>سياسة الحجز والإلغاء</h3>
+  <ul>
+    <li>يتم تأكيد الحجز بعد دفع 50% من المبلغ المقدم</li>
+    <li>يمكن إلغاء الحجز مجانًا قبل 48 ساعة من موعد الوصول</li>
+    <li>في حال الإلغاء بعد 48 ساعة، سيتم خصم 50% من المبلغ</li>
+    <li>نقبل الدفع نقدًا أو عبر البطاقات الائتمانية</li>
+    <li>يجب تقديم شهادة صحية حديثة للكلب</li>
+  </ul>
+</div>
+
+<script>
+// تحليل المعاملات من الرابط لتحديد الغرفة المختارة
+const urlParams = new URLSearchParams(window.location.search);
+const selectedRoom = urlParams.get('room');
+if (selectedRoom) {
+  document.getElementById('roomType').value = selectedRoom;
+}
+
+// تحديد تاريخ اليوم كحد أدنى لتاريخ الوصول
+const today = new Date().toISOString().split('T')[0];
+document.getElementById('checkin').setAttribute('min', today);
+</script>
+<script src="script.js"></script>
+
+</body>
+</html>

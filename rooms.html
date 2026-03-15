@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الغرف - Loving Home Hotel</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="header-wrapper">
+  <div class="top-bar">
+    <div class="right"><span>أدرج ضمن الاحتمالات</span></div>
+    <div class="left"><span>تسجيل دخول العملاء</span><button class="reserve-btn" onclick="showBookingForm()">احجز الآن</button></div>
+  </div>
+  <div class="divider"></div>
+  <div class="navbar">
+    <div class="hamburger">☰</div>
+    <div class="menu">
+      <a href="indx.html">الرئيسية</a>
+      <a href="about us.html">من نحن</a>
+      <a href="rooms.html" class="active">الغرف</a>
+      <a href="Services.html">الخدمات</a>
+      <a href="Booking.html">الحجوزات</a>
+      <a href="Contact.html">تواصل معنا</a>
+    </div>
+    <div class="logo">
+      <div class="en">Loving Home Hotel</div>
+      <div class="ar">هوتيل لوفينق هوم</div>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+  <!-- Original rooms section -->
+  <h2><i class="fas fa-home"></i> غرفنا الفاخرة</h2>
+  <p>اكتشف مجموعتنا من الغرف المصممة خصيصاً لراحة كلبك مع أحدث المرافق والتجهيزات.</p>
+  
+  <div class="rooms-grid">
+    <div class="room-card deluxe">
+      <div class="room-image">
+        <img src="https://static.sayidaty.net/styles/900_scale/public/2018/09/17/4150001-199861099.jpg.webp" alt="غرفة عادية للكلاب">
+        <div class="room-badge"><i class="fas fa-star"></i> أساسية</div>
+      </div>
+      <div class="room-info">
+        <h3>غرفة عادية للكلاب</h3>
+        <p>إقامة مريحة مع سرير ناعم، ألعاب مخصصة، ومنطقة لعب خاصة.</p>
+        <div class="room-features">
+          <span><i class="fas fa-bed"></i> سرير مريح</span>
+          <span><i class="fas fa-gamepad"></i> ألعاب</span>
+          <span><i class="fas fa-wifi"></i> مراقبة</span>
+        </div>
+        <div class="room-price">$50<span>/ليلة</span></div>
+        <button class="reserve-btn" onclick="showBookingForm('Standard Dog Room')">احجز الآن <i class="fas fa-arrow-left"></i></button>
+      </div>
+    </div>
+    
+    <div class="room-card premium">
+      <div class="room-image">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK2qRCVIKKy9x5SLmyaTqHctP_KWB44lgZig&s" alt="غرفة ديلوكس">
+        <div class="room-badge popular"><i class="fas fa-crown"></i> ديلوكس</div>
+      </div>
+      <div class="room-info">
+        <h3>غرفة ديلوكس للكلاب</h3>
+        <p>غرفة فاخرة مع إطلالة رائعة، مساحة لعب واسعة، وخدمات إضافية مميزة.</p>
+        <div class="room-features">
+          <span><i class="fas fa-eye"></i> إطلالة بانورامية</span>
+          <span><i class="fas fa-expand-arrows-alt"></i> مساحة كبيرة</span>
+          <span><i class="fas fa-spa"></i> سبا شخصي</span>
+        </div>
+        <div class="room-price">$75<span>/ليلة</span></div>
+        <button class="reserve-btn" onclick="showBookingForm('Deluxe Dog Room')">احجز الآن <i class="fas fa-arrow-left"></i></button>
+      </div>
+    </div>
+    
+    <div class="room-card luxury">
+      <div class="room-image">
+        <img src="https://static.sayidaty.net/styles/900_scale/public/2018/09/17/4149976-1344733542.jpg.webp" alt="جناح فاخر">
+        <div class="room-badge"><i class="fas fa-gem"></i> فاخر</div>
+      </div>
+      <div class="room-info">
+        <h3>جناح فاخر للكلاب</h3>
+        <p>الرفاهية القصوى مع مساحة خاصة، ألعاب متقدمة، وخدمة butler شخصية.</p>
+        <div class="room-features">
+          <span><i class="fas fa-cocktail"></i> Butler شخصي</span>
+          <span><i class="fas fa-dumbbell"></i> صالة رياضية</span>
+          <span><i class="fas fa-video"></i> تلفاز 4K</span>
+        </div>
+        <div class="room-price">$100<span>/ليلة</span></div>
+        <button class="reserve-btn" onclick="showBookingForm('Luxury Dog Suite')">احجز الآن <i class="fas fa-arrow-left"></i></button>
+      </div>
+    </div>
+  </div>
+  
+  <div style="text-align:center;margin-top:60px;">
+    <h3 style="color:#666;margin-bottom:20px;">لماذا تختار غرفنا؟</h3>
+    <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:40px;font-size:18px;">
+      <span><i class="fas fa-check-circle" style="color:var(--brand);margin-left:10px;"></i> نظافة 100%</span>
+      <span><i class="fas fa-heart" style="color:var(--brand);margin-left:10px;"></i> رعاية مخصصة</span>
+      <span><i class="fas fa-clock" style="color:var(--brand);margin-left:10px;"></i> متاح 24/7</span>
+    </div>
+  </div>
+
+  <!-- الحزم section -->
+  <h2 style="text-align: center; color: var(--brand); font-size: 2.8em; margin: 80px 0 15px 0;"><i class="fas fa-gift"></i> المميزة: الحزم المقدمة</h2>
+  <p style="text-align: center; font-size: 1.3em; color: #666; max-width: 700px; margin: 0 auto 50px;">اختر الحزمة المناسبة لكلبك من بين خياراتنا المميزة</p>
+
+  <div class="packages-grid">
+    <div class="package-card premium">
+      <div class="package-header">
+        <h2>الحزمة المقدمة</h2>
+        <div class="price-tag">الأكثر طلباً</div>
+      </div>
+      <ul class="package-features">
+        <li><i class="fas fa-check"></i> المشي أربعة مرات/ ممارسة أربعة أنشطة يوميًا</li>
+        <li><i class="fas fa-check"></i> مساحة عشب خاصة</li>
+        <li><i class="fas fa-check"></i> تحديثات/ صور اليومية</li>
+        <li><i class="fas fa-check"></i> مكافآت )على النحو المتفق عليه مع صاحب الحيوان الأليف(.</li>
+      </ul>
+      <button class="reserve-btn package-btn" onclick="showBookingForm()">احجز الحزمة المقدمة</button>
+    </div>
+
+    <div class="package-card classic">
+      <div class="package-header">
+        <h2>الكلاسيكية</h2>
+      </div>
+      <ul class="package-features">
+        <li><i class="fas fa-check"></i> المشي ثالثة مرات/ ممارسة ثالثة أنشطة يوميًا</li>
+        <li><i class="fas fa-check"></i> حظيرة لعب داخلية</li>
+        <li><i class="fas fa-check"></i> منطقة للاسترخاء</li>
+        <li><i class="fas fa-check"></i> جلسة حلاقة وتنظيف.</li>
+      </ul>
+      <button class="reserve-btn package-btn" onclick="showBookingForm()">احجز الكلاسيكية</button>
+    </div>
+
+    <div class="package-card daily">
+      <div class="package-header">
+        <h2>اليوم</h2>
+      </div>
+      <ul class="package-features">
+        <li><i class="fas fa-check"></i> المشي مرتين يوميًا</li>
+        <li><i class="fas fa-check"></i> منطقة لعب خارجية</li>
+        <li><i class="fas fa-check"></i> مسار الرشاقة</li>
+        <li><i class="fas fa-check"></i> حفر حفرة في الرمل.</li>
+      </ul>
+      <button class="reserve-btn package-btn" onclick="showBookingForm()">احجز اليوم</button>
+    </div>
+  </div>
+
+  <div style="background: #f8fafc; padding: 40px; border-radius: 25px; margin: 60px 0; text-align: center;">
+    <h3 style="color: var(--brand); margin-bottom: 20px; font-size: 2em;"><i class="fas fa-star"></i> حزم مخصصة</h3>
+    <p style="font-size: 1.3em; color: #666; max-width: 700px; margin: 0 auto 30px;">تتوفر حزم مخصصة لإقامات الطويلة أو للكلاب ذات المتطلبات الخاصة. تواصل معنا لتصميم حزمة مثالية لكلبك!</p>
+    <button class="reserve-btn" onclick="showBookingForm()" style="padding: 15px 40px; font-size: 1.1em;">اطلب حزمة مخصصة</button>
+  </div>
+</div>
+
+<!-- Include both rooms and packages styles -->
+<style>
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+.room-card {
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+.room-card:hover {
+  transform: translateY(-15px) scale(1.02);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.15);
+}
+.room-image {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+.room-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+.room-card:hover .room-image img {
+  transform: scale(1.1);
+}
+.room-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: linear-gradient(135deg, var(--brand), #15564d);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.room-badge.popular {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+.room-info {
+  padding: 30px;
+  text-align: center;
+}
+.room-card h3 {
+  color: #1f2937;
+  margin-bottom: 12px;
+  font-size: 1.6em;
+}
+.room-info p {
+  color: #6b7280;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+.room-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.room-features span {
+  background: #f0f9ff;
+  color: var(--brand);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.room-price {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: var(--brand);
+  margin-bottom: 20px;
+}
+.room-price span {
+  font-size: 0.5em;
+  font-weight: normal;
+  color: #6b7280;
+}
+.deluxe { border-top: 5px solid #10b981; }
+.premium { border-top: 5px solid #f59e0b; }
+.luxury { border-top: 5px solid #8b5cf6; }
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+.package-card {
+  background: white;
+  border-radius: 25px;
+  padding: 40px 30px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+  text-align: center;
+  position: relative;
+  transition: all 0.4s ease;
+}
+.package-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.15);
+}
+.package-header {
+  margin-bottom: 30px;
+}
+.package-header h2 {
+  font-size: 2.2em;
+  color: var(--brand);
+  margin: 0 0 10px 0;
+}
+.price-tag {
+  position: absolute;
+  top: -10px;
+  right: 20px;
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(16,185,129,0.4);
+}
+.classic {
+  border-top: 5px solid #3b82f6;
+}
+.daily {
+  border-top: 5px solid #f59e0b;
+}
+.premium {
+  border-top: 5px solid #8b5cf6;
+}
+.package-features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+  text-align: right;
+}
+.package-features li {
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 1.1em;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.package-features li:last-child {
+  border-bottom: none;
+}
+.package-features i {
+  color: var(--brand);
+  font-size: 1.2em;
+  min-width: 20px;
+}
+.package-btn {
+  width: 100%;
+  padding: 16px;
+  font-size: 1.1em;
+  font-weight: bold;
+}
+@media (max-width: 768px) {
+  .rooms-grid, .packages-grid {
+    grid-template-columns: 1fr;
+  }
+  .room-info { padding: 25px 20px; }
+  .package-card { padding: 30px 20px; }
+}
+</style>
+
+<script src="script.js"></script>
+</body>
+</html>
+
